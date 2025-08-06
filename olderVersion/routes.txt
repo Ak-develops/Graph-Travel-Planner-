@@ -1,0 +1,42 @@
+Delhi Agra 233 4.0 600
+Delhi Jaipur 280 5.0 700
+Delhi Lucknow 555 8.0 1200
+Delhi Chandigarh 260 5.0 800
+Delhi Dehradun 270 5.0 750
+
+Agra Kanpur 285 4.5 900
+Kanpur Lucknow 90 1.5 300
+Lucknow Varanasi 320 5.5 1000
+Varanasi Patna 260 5.0 800
+Patna Ranchi 330 6.0 850
+Ranchi Kolkata 395 7.0 1000
+Kolkata Bhubaneswar 440 7.5 1100
+
+Kanpur Bhopal 585 8.5 1300
+Bhopal Indore 200 3.0 600
+Bhopal Nagpur 360 5.5 1100
+Indore Ahmedabad 400 6.5 1100
+Ahmedabad Vadodara 110 2.0 300
+Vadodara Surat 150 2.5 400
+Surat Mumbai 280 5.0 800
+Mumbai Pune 150 3.0 500
+Pune Nashik 210 3.5 500
+Nashik Nagpur 615 9.0 1400
+
+Nagpur Hyderabad 500 7.5 1300
+Hyderabad Bengaluru 575 9.0 1450
+Hyderabad Vishakhapatnam 620 10.0 1600
+Bengaluru Chennai 350 6.0 1000
+Chennai Coimbatore 500 8.0 1200
+
+Gwalior Bhopal 420 6.5 1000
+Raipur Nagpur 280 4.5 800
+Guwahati Kolkata 970 15.0 2000
+
+Jaipur Udaipur 390 6.0 1000
+Udaipur Ahmedabad 260 5.0 800
+Jaipur Jodhpur 340 5.5 900
+Jodhpur Udaipur 250 4.5 700
+
+Chandigarh Dehradun 180 3.5 600
+Raipur Bhopal 530 7.5 1100
